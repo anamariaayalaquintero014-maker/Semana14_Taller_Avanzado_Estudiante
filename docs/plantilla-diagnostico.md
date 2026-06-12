@@ -4,9 +4,9 @@ Completa esta plantilla antes de modificar el codigo.
 
 ## 1. Datos del estudiante
 
-- Nombre:
-- Grupo:
-- Fecha:
+- Nombre: Ana Ayala, Melissa Rendón
+- Grupo:jornada noche
+- Fecha: 11/06/2026
 - Modalidad: Individual / Pareja
 
 ## 2. Primera revision del sitio

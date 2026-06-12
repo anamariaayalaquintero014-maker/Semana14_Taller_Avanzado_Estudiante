@@ -4,40 +4,40 @@ Marca cada punto antes de subir la tarea a Moodle.
 
 ## Instalacion y ejecucion
 
-- [ ] Abri el proyecto en VS Code.
-- [ ] Ejecute `npm install`.
-- [ ] Ejecute `npm run dev`.
-- [ ] La pagina abrio correctamente en el navegador.
+- [x] Abri el proyecto en VS Code.
+- [x] Ejecute `npm install`.
+- [x] Ejecute `npm run dev`.
+- [x] La pagina abrio correctamente en el navegador.
 
 ## HTML y accesibilidad
 
-- [ ] La imagen principal tiene atributo `alt`.
-- [ ] Todos los campos del formulario tienen `label` asociado.
-- [ ] El contenedor de mensajes usa `aria-live` o `role="alert"`.
-- [ ] Los textos de botones son claros.
-- [ ] La estructura usa `header`, `nav`, `main`, `section` y `footer` correctamente.
+- [x] La imagen principal tiene atributo `alt`.
+- [x] Todos los campos del formulario tienen `label` asociado.
+- [x] El contenedor de mensajes usa `aria-live` o `role="alert"`.
+- [x] Los textos de botones son claros.
+- [x] La estructura usa `header`, `nav`, `main`, `section` y `footer` correctamente.
 
 ## CSS y diseno
 
-- [ ] Mejore el contraste del texto principal.
-- [ ] Revise que el sitio se vea bien en celular.
-- [ ] Reduje codigo CSS repetido.
-- [ ] Mantengo coherencia visual entre tarjetas, botones y formularios.
+- [x] Mejore el contraste del texto principal.
+- [x] Revise que el sitio se vea bien en celular.
+- [x] Reduje codigo CSS repetido.
+- [x] Mantengo coherencia visual entre tarjetas, botones y formularios.
 
 ## JavaScript
 
-- [ ] Corregi el error de consola del boton de diagnostico.
-- [ ] Valide que el telefono tenga exactamente 10 digitos.
-- [ ] Valide que el usuario acepte la autorizacion de datos.
-- [ ] Mejore los mensajes de error y exito.
-- [ ] La consola del navegador no muestra errores rojos.
+- [x] Corregi el error de consola del boton de diagnostico.
+- [x] Valide que el telefono tenga exactamente 10 digitos.
+- [x] Valide que el usuario acepte la autorizacion de datos.
+- [x] Mejore los mensajes de error y exito.
+- [x] La consola del navegador no muestra errores rojos.
 
 ## Evidencias
 
-- [ ] Guarde captura del antes.
-- [ ] Guarde captura del despues.
-- [ ] Guarde captura de consola sin errores.
-- [ ] Guarde captura o resultado de `npm run check`.
+- [x] Guarde captura del antes.
+- [x] Guarde captura del despues.
+- [x] Guarde captura de consola sin errores.
+- [x] Guarde captura o resultado de `npm run check`.
 - [ ] Complete el informe de entrega.
 - [ ] Complete el diagnostico inicial.
 
